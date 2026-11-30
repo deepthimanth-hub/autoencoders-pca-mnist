@@ -172,3 +172,8 @@ The report includes all validation tables for every architecture, confusion matr
 ## Acknowledgements
 
 Course: CS601T Deep Learning, Autumn 2026 (Programming Assignment IV).
+### Output Files (plots, saved models, JSON results)
+
+All generated outputs (figures, saved autoencoder models, and result JSON files for Tasks 1 to 6) are available on Google Drive:
+
+**[Assignment 4 Results (Google Drive)](https://drive.google.com/drive/folders/1GthXqt-ONQx7w9UYpmhY7jE7MoozMv_5?usp=drive_link)**
